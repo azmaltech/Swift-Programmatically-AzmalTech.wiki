@@ -2,6 +2,7 @@
 //  Copyright © 2016 Mohammad Azmal Hossain. All rights reserved.
 
 import UIKit
+
 class ViewController: UIViewController {
   
  override func viewDidLoad() {
@@ -11,12 +12,14 @@ class ViewController: UIViewController {
   // alway use let, not var
   
   greet.center = CGPoint(x: 160, y: 284)
+
   // greet.textColor = UIColor.cyan
   greet.textColor = .cyan
   self.view .addSubview(greet)
   greet.textAlignment = .center
   greet.backgroundColor = UIColor .lightGray
   greet.text = "this is Label"
+
   //you will probably want to set the font (remember to use Dynamic type!)
 greet.font = UIFont.preferredFont(forTextStyle: .footnote)
  
