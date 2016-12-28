@@ -1,0 +1,36 @@
+import UIKit
+
+class ViewController: UIViewController {
+
+ 
+  @IBAction func sayHelloButton(_ sender: AnyObject) {
+    let alertController = UIAlertController(title: "Warning", message: "Are you sure you want to delete it.", preferredStyle: .alert)
+    
+    let cancelAction = UIAlertAction(title: "Cancel", style: .cancel) { action in
+     
+    }
+    alertController.addAction(cancelAction)
+    
+    let OKAction = UIAlertAction(title: "OK", style: .default) { action in
+      
+    }
+    alertController.addAction(OKAction)
+    
+    self.present(alertController, animated: true) {
+      
+    }
+  
+  }
+  override func viewDidLoad() {
+    super.viewDidLoad()
+  
+    
+  }
+
+  override func didReceiveMemoryWarning() {
+    super.didReceiveMemoryWarning()
+    // Dispose of any resources that can be recreated.
+  }
+
+
+}
