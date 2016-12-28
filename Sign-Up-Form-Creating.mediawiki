@@ -1,0 +1,37 @@
+//  Copyright © 2016 Mohammad Azmal Hossain. All rights reserved.
+import UIKit
+
+class ViewController: UIViewController {
+  
+  @IBAction func sayHelloButton(_ sender: AnyObject) {
+    let alertController = UIAlertController(title: "Title", message: "Message", preferredStyle: .alert)
+    alertController.addTextField { textField in
+      textField.placeholder = "Email"
+      textField.keyboardType = .emailAddress
+    }
+    
+    alertController.addTextField { textField in
+      textField.placeholder = "Password"
+  //    textField.secureTextEntry = true
+    }
+    
+    alertController.addTextField { textField in
+      textField.placeholder = "Password Confirmation"
+   //   textField.secureTextEntry = true
+    }
+    self.present(alertController, animated: true) {
+      
+    }
+    
+  }
+  override func viewDidLoad() {
+    super.viewDidLoad()
+    
+    }
+  
+  override func didReceiveMemoryWarning() {
+    super.didReceiveMemoryWarning()
+    
+  }
+  
+}
