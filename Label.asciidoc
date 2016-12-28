@@ -1,10 +1,10 @@
 
 //  Copyright © 2016 Mohammad Azmal Hossain. All rights reserved.
+
 import UIKit
 class ViewController: UIViewController {
   
- 
-override func viewDidLoad() {
+ override func viewDidLoad() {
     super.viewDidLoad()
   let greet = UILabel(frame: CGRect(x: 0, y: 0, width: 150, height: 30)) // it also related with background color
   // alway use let, not var
