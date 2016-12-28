@@ -1,7 +1,4 @@
 
-//  ViewController.swift
-
-//  Created by Mohammad Azmal Hossain on 12/4/16.
 //  Copyright © 2016 Mohammad Azmal Hossain. All rights reserved.
 
 import UIKit
