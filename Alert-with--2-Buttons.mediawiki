@@ -1,0 +1,36 @@
+
+//  Copyright © 2016 Mohammad Azmal Hossain. All rights reserved.
+import UIKit
+
+class ViewController: UIViewController {
+  
+  @IBAction func sayHelloButton(_ sender: AnyObject) {
+    let alertController = UIAlertController(title: "Title", message: "Message", preferredStyle: .alert)
+    
+   
+    let oneAction = UIAlertAction(title: "One", style: .default) { _ in }
+    let twoAction = UIAlertAction(title: "Two", style: .default) { _ in }
+    let threeAction = UIAlertAction(title: "Three", style: .default) { _ in }
+    let cancelAction = UIAlertAction(title: "Cancel", style: .cancel) { _ in }
+    
+    alertController.addAction(oneAction)
+    alertController.addAction(twoAction)
+    alertController.addAction(threeAction)
+    alertController.addAction(cancelAction)
+    
+    self.present(alertController, animated: true) {
+      
+    }
+    
+  }
+  override func viewDidLoad() {
+    super.viewDidLoad()
+    
+    }
+  
+  override func didReceiveMemoryWarning() {
+    super.didReceiveMemoryWarning()
+    
+  }
+  
+}
