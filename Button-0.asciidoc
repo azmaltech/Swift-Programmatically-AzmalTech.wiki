@@ -16,7 +16,7 @@ import UIKit
      
      myButton.addTarget(self, action: #selector(ViewController.pressedAction),for: .touchUpInside)
      // myButton.addTarget(self, action: "pressedAction", forControlEvents: .TouchUpInside)
-
+// myButton.addTarget(self, action:#selector(self.buttonClicked), for: .touchUpInside)
      self.view.addSubview(myButton)
    }
    
