@@ -9,6 +9,7 @@ import UIKit
      super.viewDidLoad()
  let myButton = UIButton()
   myButton.setTitle("Hai Touch Me", for:  .normal)
+// myButton.setTitle("✸", forState: .Normal)
      myButton.backgroundColor = UIColor.blue   // for background color
      myButton.frame = CGRect(x: 50, y: 250, width: 150, height: 50)
      
