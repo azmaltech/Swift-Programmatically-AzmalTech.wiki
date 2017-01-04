@@ -11,18 +11,28 @@ import UIKit
   myButton.setTitle("Hai Touch Me", for:  .normal)
 // myButton.setTitle("✸", forState: .Normal)
      myButton.backgroundColor = UIColor.blue   // for background color
+//  myButton.setTitleColor(UIColor.blueColor, forState: .Normal)
      myButton.frame = CGRect(x: 50, y: 250, width: 150, height: 50)
      
      myButton.addTarget(self, action: #selector(ViewController.pressedAction),for: .touchUpInside)
-     
+     // myButton.addTarget(self, action: "pressedAction", forControlEvents: .TouchUpInside)
+
      self.view.addSubview(myButton)
    }
    
    
    func pressedAction(_sender: UIButton){
-     NSLog("you clicked on button 5@", _sender.tag)
+    print("you clicked on button 5@", _sender.tag)
    }
-
+/*
+func pressedAction(sender: UIButton!) {
+            var alertView = UIAlertView();
+            alertView.addButtonWithTitle("Ok");
+            alertView.title = "title";
+            alertView.message = "message";
+            alertView.show();
+        }
+*/
    override func didReceiveMemoryWarning() {
      super.didReceiveMemoryWarning()
      // Dispose of any resources that can be recreated.
