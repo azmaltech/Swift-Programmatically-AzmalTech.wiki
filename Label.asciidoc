@@ -22,7 +22,9 @@ class ViewController: UIViewController {
 
   //you will probably want to set the font (remember to use Dynamic type!)
 greet.font = UIFont.preferredFont(forTextStyle: .footnote)
- 
+ // greet.font = UIFont(name: "MarkerFelt-Thin", size: 45)
+        
+        greet.numberOfLines = 5
   
     }
   
