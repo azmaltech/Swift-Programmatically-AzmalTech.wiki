@@ -1,0 +1,9 @@
+ func addTextField(){
+    let myTextField = UITextField()
+    myTextField.frame = CGRect(x: 30, y: 30, width: 200, height: 30)
+    myTextField.backgroundColor = UIColor.white
+    myTextField.placeholder = "search"
+    myTextField.textAlignment = .center
+    self.view.addSubview(myTextField)
+    
+  }
