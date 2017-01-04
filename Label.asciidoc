@@ -9,7 +9,7 @@ class ViewController: UIViewController {
     super.viewDidLoad()
 
   let greet = UILabel(frame: CGRect(x: 0, y: 0, width: 150, height: 30)) // it also related with background color
-  // alway use let, not var
+  // always use let, not var
   
   greet.center = CGPoint(x: 160, y: 284)
 
