@@ -5,5 +5,4 @@
     myTextField.placeholder = "search"
     myTextField.textAlignment = .center
     self.view.addSubview(myTextField)
-    
-  }
+     }
