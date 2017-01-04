@@ -10,7 +10,7 @@ import UIKit
  let myButton = UIButton()
   myButton.setTitle("Hai Touch Me", for:  .normal)
      myButton.backgroundColor = UIColor.blue   // for background color
-     myButton.frame = CGRect(x: 15, y: 50, width: 300, height: 500)
+     myButton.frame = CGRect(x: 50, y: 250, width: 150, height: 50)
      
      myButton.addTarget(self, action: #selector(ViewController.pressedAction),for: .touchUpInside)
      
