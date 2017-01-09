@@ -25,17 +25,11 @@ import UIKit
    
    
    func pressedAction(_sender: UIButton){
-    print("you clicked on button 5@", _sender.tag)
+    print("you clicked on button ")
    }
 /*
 func pressedAction(sender: UIButton!) {
-            var alertView = UIAlertView();
-                alertView.title = "title";
-            alertView.message = "message";
-            alertView.addButtonWithTitle("Ok");
-            
-            
-            alertView.show();
+         
         }
 */
   
