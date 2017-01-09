@@ -1,9 +1,5 @@
-import UIKit
 
-class ViewController: UIViewController {
 
- 
-  @IBAction func sayHelloButton(_ sender: AnyObject) {
     let alertController = UIAlertController(title: nil, message: "Takes the appearance of the bottom bar if specified; otherwise, same as UIActionSheetStyleDefault.", preferredStyle: .actionSheet)
     
     let cancelAction = UIAlertAction(title: "Cancel", style: .cancel) { action in
@@ -25,17 +21,7 @@ class ViewController: UIViewController {
       
     }
   
-  }
-  override func viewDidLoad() {
-    super.viewDidLoad()
-  
-    
-  }
-
-  override func didReceiveMemoryWarning() {
-    super.didReceiveMemoryWarning()
-    
-  }
 
 
-}
+
+
