@@ -27,17 +27,15 @@ import UIKit
 /*
 func pressedAction(sender: UIButton!) {
             var alertView = UIAlertView();
-            alertView.addButtonWithTitle("Ok");
-            alertView.title = "title";
+                alertView.title = "title";
             alertView.message = "message";
+            alertView.addButtonWithTitle("Ok");
+            
+            
             alertView.show();
         }
 */
-   override func didReceiveMemoryWarning() {
-     super.didReceiveMemoryWarning()
-     // Dispose of any resources that can be recreated.
-  }
-
+  
    
 
  }
