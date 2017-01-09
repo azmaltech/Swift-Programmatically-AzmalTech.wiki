@@ -3,10 +3,6 @@
 
 import UIKit
 
-class ViewController: UIViewController {
-  
- override func viewDidLoad() {
-    super.viewDidLoad()
 
   let greet = UILabel(frame: CGRect(x: 0, y: 0, width: 150, height: 30)) // it also related with background color
   // always use let, not var
@@ -16,6 +12,7 @@ class ViewController: UIViewController {
   // greet.textColor = UIColor.cyan
   greet.textColor = .cyan
   self.view .addSubview(greet)
+
   greet.textAlignment = .center
   greet.backgroundColor = UIColor .lightGray
   greet.text = "this is Label"
@@ -30,11 +27,4 @@ greet.font = UIFont.preferredFont(forTextStyle: .footnote)
 //  greet.layer.borderColor = myColor.cgColor
   greet.layer.borderColor = UIColor(red: 0.5, green:0.5, blue: 0, alpha: 1.0).cgColor
   greet.layer.cornerRadius = CGFloat(10)  
-    }
-  
  
-  
-}
-
-
-. . 
