@@ -13,11 +13,14 @@ import UIKit
      myButton.backgroundColor = UIColor.blue   // for background color
 //  myButton.setTitleColor(UIColor.blueColor, forState: .Normal)
      myButton.frame = CGRect(x: 50, y: 250, width: 150, height: 50)
+
       myButton.layer.borderWidth = 1;
   // let myColor = UIColor(red: 0.5, green:0.5, blue: 0, alpha: 1.0)
 //  myButton.layer.borderColor = myColor.cgColor
  myButton.layer.borderColor = UIColor(red: 0.5, green:0.5, blue: 0, alpha: 1.0).cgColor
-  myButton.layer.cornerRadius = CGFloat(10)     myButton.addTarget(self, action: #selector(ViewController.pressedAction),for: .touchUpInside)
+  myButton.layer.cornerRadius = CGFloat(10)   
+
+  myButton.addTarget(self, action: #selector(ViewController.pressedAction),for: .touchUpInside)
      
 // myButton.addTarget(self, action:#selector(self.buttonClicked), for: .touchUpInside)
      self.view.addSubview(myButton)
