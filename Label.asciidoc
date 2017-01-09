@@ -25,13 +25,14 @@ greet.font = UIFont.preferredFont(forTextStyle: .footnote)
  // greet.font = UIFont(name: "MarkerFelt-Thin", size: 45)
         
         greet.numberOfLines = 5
-  
+ buttonOne.layer.borderWidth = 1;
+  // let myColor = UIColor(red: 0.5, green:0.5, blue: 0, alpha: 1.0)
+//  greet.layer.borderColor = myColor.cgColor
+  greet.layer.borderColor = UIColor(red: 0.5, green:0.5, blue: 0, alpha: 1.0).cgColor
+  greet.layer.cornerRadius = CGFloat(10)  
     }
   
-  override func didReceiveMemoryWarning() {
-    super.didReceiveMemoryWarning()
-    
-  }
+ 
   
 }
 
