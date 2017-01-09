@@ -1,10 +1,4 @@
 
-//  Copyright © 2016 Mohammad Azmal Hossain. All rights reserved.
-import UIKit
-
-class ViewController: UIViewController {
-  
-  @IBAction func sayHelloButton(_ sender: AnyObject) {
     let alertController = UIAlertController(title: "Title", message: "Message", preferredStyle: .alert)
     
    
@@ -22,15 +16,5 @@ class ViewController: UIViewController {
       
     }
     
-  }
-  override func viewDidLoad() {
-    super.viewDidLoad()
-    
-    }
   
-  override func didReceiveMemoryWarning() {
-    super.didReceiveMemoryWarning()
-    
-  }
-  
-}
+
