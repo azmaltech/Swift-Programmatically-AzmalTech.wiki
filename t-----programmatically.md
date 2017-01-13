@@ -1,6 +1,4 @@
-Swift is the new programming language of Apple. It will give Objective-C a hard time.
 
-Below an example how to add a status item to the statusbar, with a menu and items.
 
 func applicationDidFinishLaunching(aNotification: NSNotification?) {  
         let bar = NSStatusBar.systemStatusBar()
