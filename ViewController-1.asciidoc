@@ -4,7 +4,7 @@
 func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject: AnyObject]?) -> Bool {
   
   // Initialize the window
-  window = UIWindow.init(frame: UIScreen.mainScreen().bounds)
+  window = UIWindow.init(frame: UIScreen.main.bounds)
   
   // Set Background Color of window
   window?.backgroundColor = UIColor.whiteColor()
