@@ -6,7 +6,7 @@ import UIKit
 
   let greet = UILabel(frame: CGRect(x: 0, y: 0, width: 150, height: 30)) // it also related with background color
   // always use let, not var
-  
+  // greet.frame = CGRect(x: 100, y: 50, width: view.frame.width - 200, height: 40)
   greet.center = CGPoint(x: 160, y: 284)
 
   // greet.textColor = UIColor.cyan
