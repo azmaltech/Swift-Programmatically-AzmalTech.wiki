@@ -33,6 +33,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
  
     
     // for apps own bars color
+ // select "Info.plist" in "project Navigator" add "View controller-based status bar appearance". Next select "Value" to "NO"  
     application.statusBarStyle = .lightContent
     
     // Override point for customization after application launch.
