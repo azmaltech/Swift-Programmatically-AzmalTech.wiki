@@ -21,7 +21,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
   //  UITabBar.appearance().titleTextAttributes = [NSForegroundColorAttributeName: UIColor.white()]
     
   
-    
+     // select "Info.plist" in "project Navigator" add "View controller-based status bar appearance". Next select "Value" to "NO"  
     application.statusBarStyle = .lightContent
     
     
