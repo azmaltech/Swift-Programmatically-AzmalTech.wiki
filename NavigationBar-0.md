@@ -28,6 +28,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     UINavigationBar.appearance().titleTextAttributes = [NSForegroundColorAttributeName: UIColor.white]
     
     // for apps own bars color
+ // select "Info.plist" in "project Navigator" add "View controller-based status bar appearance". Next select "Value" to "NO"  
     application.statusBarStyle = .lightContent
     
     // Override point for customization after application launch.
