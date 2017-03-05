@@ -17,7 +17,7 @@ class MainViewController: UIViewController {
   }
   
   func setupLabel() {
-   // let label = UILabel()
+   
     label.frame = CGRect(x: 40, y: 80, width: 300, height: 60)
     label.text = "welcome to my world"
     label.textColor = UIColor.yellow
@@ -30,7 +30,7 @@ class MainViewController: UIViewController {
   }
   
   func setupTextField() {
-    // let textField = UITextField()
+    
     textField.frame = CGRect(x: 10, y: 200, width: self.view.frame.size.width - 20, height: 60)
     textField.placeholder = "text here"
     textField.textAlignment = .center
