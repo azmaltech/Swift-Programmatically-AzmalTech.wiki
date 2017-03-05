@@ -90,8 +90,7 @@ class MainViewController: UIViewController {
   
   func buttonTarget() {
     
-    print("123")
-    
+   
     let vcPass = SecondViewController()
     vcPass.stringPassed = textField.text!
     self.navigationController?.pushViewController(vcPass, animated: true)
@@ -125,13 +124,15 @@ class SecondViewController: UIViewController {
     
     secondLabel.frame = CGRect(x: 40, y: 80, width: 150, height: 60)
     
-    if let outputText =  stringPassed
-    {
-      secondLabel.text = outputText
-    }else
-    {
-      secondLabel.text = "this is Second Page"
-    }
+       secondLabel.text = stringPassed
+
+//    if let outputText =  stringPassed
+//    {
+//      secondLabel.text = outputText
+//    }else
+//    {
+//      secondLabel.text = "this is Second Page"
+//    }
     
     secondLabel.textColor = UIColor.green
     secondLabel.font = UIFont.boldSystemFont(ofSize: 25)
