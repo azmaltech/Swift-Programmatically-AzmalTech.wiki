@@ -1,0 +1,8 @@
+ let progressView = UIProgressView(progressViewStyle:UIProgressViewStyle.default)
+
+    progressView.center = self.view.center
+    progressView.progress = 0.5
+    self.view.addSubview(progressView)
+    progressView.setProgress(0.8,animated:true)
+    progressView.progressTintColor = UIColor.green
+    progressView.trackTintColor = UIColor.blue
