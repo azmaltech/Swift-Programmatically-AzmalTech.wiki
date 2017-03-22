@@ -1,15 +1,39 @@
-i am trying to add UIWebView programmatically in swift. but it's not working. please help me
 
-let webview = UIWebView()
+// in Info.plist add "App Transport Security Settings" and in "App Transport Security Settings" add "Allow Arbitrary Loads"
+import UIKit
 
-webview.frame = CGRect(x: 20, y: 240, width: 280, height: 310)
+class ViewController: UIViewController {
 
-let url = NSURL(string: "http://azmalonline.blogspot.com/")
+        let webView = UIWebView()
+        
+            override func viewDidLoad() {
+                super.viewDidLoad()
+                // Do any additional setup after loading the view, typically from a nib.
+                
+                view.backgroundColor = .green
+                
+                webViewSetup()
+                
+            }
 
-let request = NSURLRequest(url: url as! URL)
+        override func didReceiveMemoryWarning() {
+            super.didReceiveMemoryWarning()
+            // Dispose of any resources that can be recreated.
+        }
 
-webview.scalesPageToFit = true
+                func webViewSetup() {
 
-webview.loadRequest(request as URLRequest)
+                    webView.frame = CGRect(x: 0, y: 0, width: view.frame.size.width, height: view.frame.size.height)
 
-self.view.addSubview(webview)
+                    // let url = NSURL(string: "http://azmalonline.blogspot.com/")
+              let myUrl = NSURL(string: "https://www.facebook.com/photo.php?fbid=181200285605224&set=picfp.100011457625345.171495266575726&type=3&theater")
+                    
+                    let myRequest = NSURLRequest(url: myUrl as! URL)
+                    webView.scalesPageToFit = true
+                    webView.loadRequest(myRequest as URLRequest)
+                    
+                    view.addSubview(webView)
+                    
+                            }
+
+}
