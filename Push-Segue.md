@@ -1,0 +1,1 @@
+self.navigationController?.pushViewController(UIViewController(), animated: true)
