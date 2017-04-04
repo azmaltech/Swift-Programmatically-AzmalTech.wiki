@@ -1,11 +1,13 @@
 
 import UIKit
+
 class ViewController: UITabBarController, UITabBarControllerDelegate {
   
   override func viewDidLoad() {
     super.viewDidLoad()
     
     //Assign self for delegate for that ViewController can respond to UITabBarControllerDelegate methods
+
     self.delegate = self
     
   }
@@ -48,6 +50,7 @@ class ViewController: UITabBarController, UITabBarControllerDelegate {
 class TabOneViewController: UIViewController {
   override func viewDidLoad() {
     super.viewDidLoad()
+
     // Do any additional setup after loading the view.
     self.view.backgroundColor = UIColor.blue
     self.title = "Tab 1 Blue"
