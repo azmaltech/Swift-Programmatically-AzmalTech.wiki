@@ -1,6 +1,7 @@
 import UIKit
 
 class ViewController: UIViewController {
+
     //instantiating an object of image view.
     var imageView: UIImageView!
     //instantiating an object of scroll view.
