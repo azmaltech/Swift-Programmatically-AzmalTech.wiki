@@ -1,4 +1,5 @@
  let button = UIButton()
+
         button.frame = CGRect(x: 5, y: 70, width: self.view.frame.size.width - 10, height: 150)
         button.setTitle("Attractive Places", for: .normal)
          //button.setTitle("✸", for: .normal)
