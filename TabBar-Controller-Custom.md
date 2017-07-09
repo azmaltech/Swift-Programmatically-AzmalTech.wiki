@@ -1,3 +1,6 @@
+
+
+import Foundation
 import UIKit
 
 class CustomTabBarController: UITabBarController {
@@ -6,51 +9,55 @@ class CustomTabBarController: UITabBarController {
         super.viewDidLoad()
         
         
+        let layout = UICollectionViewFlowLayout()
+            let homeProductCollectionView = HomeProductCollectionView(collectionViewLayout: layout)
+        homeProductCollectionView.navigationItem.title = "Product Category"
         
-       
-        let homeVCNavController = UINavigationController(rootViewController: HomeCVC(collectionViewLayout: UICollectionViewFlowLayout()))
-        homeVCNavController.tabBarItem.title = "Home"
-        homeVCNavController.tabBarItem.image = UIImage(named: "logo")?.withRenderingMode(.alwaysOriginal)
+        let homeNavController = UINavigationController(rootViewController: homeProductCollectionView)
         
-        
-//        let transportLayout = UICollectionViewFlowLayout()
-//        let transportCVC = UICollectionViewController(collectionViewLayout: transportLayout)
-        let transportVC = Transport()
-        transportVC.navigationItem.title = "Transport"
-        
-        let transportNavController = UINavigationController(rootViewController: transportVC)
-        transportNavController.tabBarItem.title = " Transport "
-        transportNavController.tabBarItem.image = UIImage(named: "logo")?.withRenderingMode(.alwaysOriginal)
+        homeNavController.tabBarItem.title = " Product Category"
+        homeNavController.tabBarItem.image = UIImage(named: "product_icon")?.withRenderingMode(.alwaysOriginal)
         
         
-        let emergencyCallController = EmergencyCallTVC()
-        emergencyCallController.navigationItem.title = "Emergency Call"
         
-        let emergencyNavController = UINavigationController(rootViewController: emergencyCallController)
-        emergencyNavController.tabBarItem.title = "Emergency Call"
-        emergencyNavController.tabBarItem.image = UIImage(named: "logo")?.withRenderingMode(.alwaysOriginal)
-       
-       
-       
+        //        let serviceLayout = UICollectionViewFlowLayout()
+        //        let serviceCollectionViewCon = UICollectionViewController(collectionViewLayout: transportLayout)
+        let serviceController = ServiceViewController()
+        serviceController.navigationItem.title = "Service"
         
-        let map = Map()
-        map.navigationItem.title = "Map"
-        let mapNavController = UINavigationController(rootViewController: map)
+        let serviceNavController = UINavigationController(rootViewController: serviceController)
+        serviceNavController.tabBarItem.title = " Service "
+        serviceNavController.tabBarItem.image = UIImage(named: "service_icon")?.withRenderingMode(.alwaysOriginal)
         
-        mapNavController.tabBarItem.title = "Map"
-        mapNavController.tabBarItem.image = UIImage(named: "logo")?.withRenderingMode(.alwaysOriginal)
-
-        let hotelGuestHouseVC = HotelGuestHouse()
-        hotelGuestHouseVC.navigationItem.title = "Hotel & Guest House"
-        let hotelGuestHouseNavController = UINavigationController(rootViewController: hotelGuestHouseVC)
         
-       hotelGuestHouseNavController.tabBarItem.title = "  Hotel & Guest House  "
-        hotelGuestHouseNavController.tabBarItem.image = UIImage(named: "hotel")?.withRenderingMode(.alwaysOriginal)
+        let dealController = DealViewController()
+        dealController.navigationItem.title = "Deals"
+        
+        let dealNavController = UINavigationController(rootViewController: dealController)
+        dealNavController.tabBarItem.title = "Deals"
+        dealNavController.tabBarItem.image = UIImage(named: "deal_icon")?.withRenderingMode(.alwaysOriginal)
         
         
         
         
-        viewControllers = [homeVCNavController,emergencyNavController,transportNavController,hotelGuestHouseNavController,mapNavController]
+        let storeController = StoreViewController()
+        storeController.navigationItem.title = "Store"
+        let storeNavController = UINavigationController(rootViewController: storeController)
+        
+        storeNavController.tabBarItem.title = "Store"
+        storeNavController.tabBarItem.image = UIImage(named: "store_icon")?.withRenderingMode(.alwaysOriginal)
+        
+        let MeController = MeViewController()
+        MeController.navigationItem.title = "Me"
+        let MeNavController = UINavigationController(rootViewController: MeController)
+        
+        MeNavController.tabBarItem.title = "Me"
+        MeNavController.tabBarItem.image = UIImage(named: "user_icon")?.withRenderingMode(.alwaysOriginal)
+        
+        
+        
+        
+        viewControllers = [homeNavController,dealNavController,serviceNavController,MeNavController,storeNavController]
         
         tabBar.isTranslucent = false
         
