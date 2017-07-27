@@ -1,4 +1,4 @@
-// textView and textField are similar almost, but textView is for multiple lines and textField is for single line
+textView and textField are similar almost, but textView is for multiple lines and textField is for single line
     
 let textview = UITextView()
 
