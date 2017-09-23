@@ -5,7 +5,7 @@ import UIKit
 class MyCollectionViewController: UICollectionViewController, UICollectionViewDelegateFlowLayout {
     
     let myCellid = "mycellid"
-    var items = ["myItem 1", "myItem 2", "myItem 3"]
+    var myArray = ["myItem 1", "myItem 2", "myItem 3"]
 
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -27,9 +27,9 @@ class MyCollectionViewController: UICollectionViewController, UICollectionViewDe
 
     
     func insert() {
-        items.append("ItemText \(items.count + 1)")
+        myArray.append("ItemText \(myArray.count + 1)")
         
-        let insertionIndexPath = IndexPath(row: items.count - 1, section: 0)
+        let insertionIndexPath = IndexPath(row: myArray.count - 1, section: 0)
         
      
         
@@ -37,12 +37,12 @@ class MyCollectionViewController: UICollectionViewController, UICollectionViewDe
     }
     
     override func collectionView(_ collectionView: UICollectionView, numberOfItemsInSection section: Int) -> Int {
-        return items.count
+        return myArray.count
     }
     
     override func collectionView(_ collectionView: UICollectionView, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
         let myCell = collectionView.dequeueReusableCell(withReuseIdentifier: myCellid, for: indexPath) as! MyCell
-        myCell.nameLabel.text = items[indexPath.row]
+        myCell.nameLabel.text = myArray[indexPath.item]
         myCell.myCollectionViewController = self
         return myCell
     }
@@ -55,8 +55,8 @@ class MyCollectionViewController: UICollectionViewController, UICollectionViewDe
     
     func deleteCell(_ cell: UICollectionViewCell) {
         if let deletionIndexPath = collectionView?.indexPath(for: cell) {
-            items.remove(at: deletionIndexPath.row)
-           // collectionView?.deleteRows(at: [deletionIndexPath], with: .automatic)
+            myArray.remove(at: deletionIndexPath.item)
+          
             
             collectionView?.deleteItems(at: [deletionIndexPath])
         }
