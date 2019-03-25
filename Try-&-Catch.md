@@ -4,7 +4,8 @@ The difference here is that Data(contentsOf: url) does not return an Optional an
 
 So you can use it in Do-Catch but without guard:
 
-   do {
+
+     do {
     let data = try Data(contentsOf: url)
     // do something with data
     // if the call fails, the catch block is executed
